@@ -1,3 +1,8 @@
 #EXTM3U #ULUSAL KANALLARI İÇERİR | KARİZMO TV#
-#EXTINF:-1, TR: TRT 1 HD
+
+#EXTINF:-1 tvg-id="TRT 1 HD-TR" tvg-name="TRT 1 HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TRT 1 HD 
 https://tv-trt1.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="TRT 2 HD-TR" tvg-name="TRT 2 HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TRT 2 HD
+https://tv-trt2-ts.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="ATV HD-TR" tvg-name="ATV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",ATV HD
+http://stream-7b694ce7e.nmbs.top/m3u/Turkish/3a6031a0e6.m3u8
