@@ -34,4 +34,41 @@ https://trkvz-live.ercdn.net/a2tv/a2tv_720p.m3u8?st=QU1jrT4YqJ9JHaJRl5CYww&e=159
 https://zahir.tvizlehd.com/tv85360.m3u8?tkn=Vnw4v2n9nH_HhaeBjNCtTw&tms=1592065530&hst=www.canlitv.vin
 #EXTINF:-1 tvg-id="TLC TV HD-TR" tvg-name="TLC TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TLC TV HD
 https://pa9agxjg.rocketcdn.com/tlctv.smil/chunklist_b2328000_sltur.m3u8
+#EXTINF:-1 tvg-id="TRT WORLD HD-TR" tvg-name="TRT WORLD HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TRT WORLD HD
+http://tv-trtworld.live.trt.com.tr/master_720.m3u8
+
+
+#EXTINF:-1 tvg-id="TRT HABER HD-TR" tvg-name="TRT HABER HD-TR" group-title="(*HABER*) - KARİZMO TV",TRT HABER HD-TR
+https://tv-trthaber.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="HABERTÜRK TV HD-TR" tvg-name="HABERTÜRK TV HD-TR" group-title="(*HABER*) - KARİZMO TV",HABERTÜRK TV HD-TR
+https://ciner-live.ercdn.net/haberturk/haberturk_720p.m3u8?e=1592058818&st=rIGqxZB7tQU9Ahb7sQY4lw&tv=1
+#EXTINF:-1 tvg-id="CNN TÜRK HD-TR" tvg-name="CNN TÜRK HD-TR" group-title="(*HABER*) - KARİZMO TV",CNN TÜRK HD-TR
+https://soledge13.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_4_1000/fragment_1000_2020_06_13_12_39_44_20351757.ts
+#EXTINF:-1 tvg-id="A HABER HD-TR" tvg-name="A HABER HD-TR" group-title="(*HABER*) - KARİZMO TV",A HABER HD-TR
+https://trkvz-live.ercdn.net/ahaberhd/ahaberhd_720p.m3u8?st=UR10dsEptfHhMidlshQQiA&e=1592097511&SessionID=1.3.72066500.1592052309&StreamGroup=canli-yayin&Site=ahaber&DeviceGroup=web
+#EXTINF:-1 tvg-id="NTV HD-TR" tvg-name="NTV HD-TR" group-title="(*HABER*) - KARİZMO TV",NTV HD-TR
+https://r3---sn-cxab5jvh-cg06.googlevideo.com/videoplayback?expire=1592074019&ei=w8rkXvnVCaCE6dsPt_W5iAo&ip=193.121.95.23&id=XEJM4Hcgd3M.3&itag=136&aitags=133%2C134%2C135%2C136%2C160&source=yt_live_broadcast&requiressl=yes&mh=ay&mm=44%2C29&mn=sn-cxab5jvh-cg06%2Csn-5hnedn7z&ms=lva%2Crdu&mv=m&mvi=2&pcm2cms=yes&pl=16&initcwndbps=1132500&vprv=1&live=1&hang=1&noclen=1&mime=video%2Fmp4&gir=yes&mt=1592052378&fvip=3&keepalive=yes&c=WEB_EMBEDDED_PLAYER&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cvprv%2Clive%2Chang%2Cnoclen%2Cmime%2Cgir&sig=AOq0QJ8wRAIgGY2rJtf0Jdijlh7GD9TCXVd1xuK_Sbv8moCkcYWlYdcCIAjFmoefo7GRT-mMPMnhJbcjQIe0ZAxxSlfHjA4oNsLq&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpcm2cms%2Cpl%2Cinitcwndbps&lsig=AG3C_xAwRAIgZP3LdzQ2Rjwxx0KNDQ21uhePXNW9Wkob8sTZ4cfn3AkCICwy1oeJaj15gMOWH8jdiFN5laAkjiX0hi-GGbJ6Ku7v&alr=yes&cpn=VYvxhKSwRB5DxoDE&cver=20200609&headm=3&rn=1
+#EXTINF:-1 tvg-id="ULUSAL KANAL HD-TR" tvg-name="ULUSAL KANAL HD-TR" group-title="(*HABER*) - KARİZMO TV",ULUSAL KANAL HD-TR
+https://stream-05.dc3.dailymotion.com/sec(cJHE1fieFQVo8pNiUYcfEONgaTp3ijz8iPGEfKU8evo)/dm/3/x6c7r09/s/live-3.m3u8
+#EXTINF:-1 tvg-id="HABER GLOBAL HD-TR" tvg-name="HABER GLOBAL HD-TR" group-title="(*HABER*) - KARİZMO TV",HABER GLOBAL HD-TR
+https://stream-01.ix7.dailymotion.com/sec(mXyIj4CBCQvohplCKOf--IcrLkCkx1QHs7l_JZCZpqM)/dm/3/x7df5ih/s/live-3.m3u8
+#EXTINF:-1 tvg-id="HALK TV HD-TR" tvg-name="HALK TV HD-TR" group-title="(*HABER*) - KARİZMO TV",HALK TV HD-TR
+https://r4---sn-cxab5jvh-cg0es.googlevideo.com/videoplayback?expire=1592074324&ei=9MvkXtzANpGB6dsPjqqFkAM&ip=193.121.95.23&id=-KQuSHhLu0Y.0&itag=136&aitags=133%2C134%2C135%2C136%2C160%2C242%2C243%2C244%2C247%2C278&source=yt_live_broadcast&requiressl=yes&mh=_G&mm=44%2C29&mn=sn-cxab5jvh-cg0es%2Csn-5hnekn76&ms=lva%2Crdu&mv=m&mvi=3&pl=16&initcwndbps=1168750&vprv=1&live=1&hang=1&noclen=1&mime=video%2Fmp4&gir=yes&mt=1592052677&fvip=4&keepalive=yes&c=WEB_EMBEDDED_PLAYER&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cvprv%2Clive%2Chang%2Cnoclen%2Cmime%2Cgir&sig=AOq0QJ8wRgIhAIkQRzD3xtOBbow2EbmdRRHHSjoqVAFvN0Syr_Llc_AyAiEAoCqyrQx01Pnpa2MkYNt-grqmRrdFDfnJdgApFRuKi3Q%3D&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=AG3C_xAwRAIgZdDNmaT6tWM2hQGiTzsx21vViiqD9Xt2R2DrHy-goVkCICf6iawTcVdY6c4b4TrW8cs1b8TmYXugY8VadWy4B2Tk
+#EXTINF:-1 tvg-id="KANAL 24 HD-TR" tvg-name="KANAL 24 HD-TR" group-title="(*HABER*) - KARİZMO TV",KANAL 24 HD-TR
+https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/chunklist_b896000.m3u8
+#EXTINF:-1 tvg-id="ÜLKE TV HD-TR" tvg-name="ÜLKE TV HD-TR" group-title="(*HABER*) - KARİZMO TV",ÜLKE TV HD-TR
+https://live.kanal7.com/live/ulkeTvLiveDesktop/72325.ts
+#EXTINF:-1 tvg-id="TV100 HD-TR" tvg-name="TV100 HD-TR" group-title="(*HABER*) - KARİZMO TV",TV100 HD-TR
+https://r6---sn-cxab5jvh-cg0l.googlevideo.com/videoplayback?expire=1592074660&ei=RM3kXpSDKtio7gOzsbqwDw&ip=193.121.95.23&id=9NMCgLjGVRU.4&itag=136&aitags=133%2C134%2C135%2C136%2C137%2C160&source=yt_live_broadcast&requiressl=yes&mh=cS&mm=44%2C29&mn=sn-cxab5jvh-cg0l%2Csn-5hnedn7l&ms=lva%2Crdu&mv=m&mvi=5&pl=16&initcwndbps=1202500&vprv=1&live=1&hang=1&noclen=1&mime=video%2Fmp4&gir=yes&mt=1592052978&fvip=6&keepalive=yes&c=WEB_EMBEDDED_PLAYER&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cvprv%2Clive%2Chang%2Cnoclen%2Cmime%2Cgir&sig=AOq0QJ8wRQIgEAEPZ_stczeAsvtS268y3zio-ZZMyo7kMDpYxjfzswgCIQDkYBXRPTzLIxldCZeqAM-oQ5oDw9JJNQkg3KStUMBz1w%3D%3D&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=AG3C_xAwRQIgYsPBffzoxvfqTTGfFQgZTK_on1Vkfc_SCucPx1wzuOYCIQDCKWuwsJzTKRG02pvuyQSCoAZDzo3FAllfnk9Gi8O2Ew%3D%3D
+
+
+#EXTINF:-1 tvg-id="TRT SPOR HD-TR" tvg-name="TRT SPOR HD-TR" group-title="(*SPOR*) - KARİZMO TV",TRT SPOR HD-TR
+http://iptvmasterlink.dyndns.org:8080/Entry/trtsporhd_yeni/index.m3u8
+#EXTINF:-1 tvg-id="BEIN SPORTS HABER HD-TR" tvg-name="BEIN SPORTS HABER HD-TR" group-title="(*SPOR*) - KARİZMO TV",BEIN SPORTS HABER HD-TR
+https://life.tvizlehd.com/beinsporthaber2.m3u8?tkn=LCY6px5pL85IACyC-0gOkA&tms=1592067984&hst=www.canlitv.vin
+#EXTINF:-1 tvg-id="A SPOR HD-TR" tvg-name="A SPOR HD-TR" group-title="(*SPOR*) - KARİZMO TV",A SPOR HD-TR
+https://trkvz-live.ercdn.net/asporhd/asporhd_720p.m3u8?st=ZaxwdZ2CcGS69m_Y4vZM5w&e=1592098998&SessionID=1.3.500958553.1592053796&StreamGroup=canli-yayin&Site=aspor&DeviceGroup=web
+#EXTINF:-1 tvg-id="FB TV HD-TR" tvg-name="FB TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",FB TV HD-TR
+https://stream-07.ix7.dailymotion.com/sec(1zZZZ1Jh3MWAQUOGa2TxYk0tnFrc6JMer2Zi3ELUO20)/dm/3/x21oo10/s/live-3.m3u8
+
 
