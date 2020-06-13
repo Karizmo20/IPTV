@@ -64,11 +64,49 @@ https://r6---sn-cxab5jvh-cg0l.googlevideo.com/videoplayback?expire=1592074660&ei
 
 #EXTINF:-1 tvg-id="TRT SPOR HD-TR" tvg-name="TRT SPOR HD-TR" group-title="(*SPOR*) - KARİZMO TV",TRT SPOR HD-TR
 http://iptvmasterlink.dyndns.org:8080/Entry/trtsporhd_yeni/index.m3u8
+#EXTINF:-1 tvg-id="TRT SPOR 2 HD-TR" tvg-name="TRT SPOR 2 HD-TR" group-title="(*SPOR*) - KARİZMO TV",TRT SPOR 2 HD-TR
+https://hafiz.tvizlehd.com/trtspor2-28459.ts?tkn=e5sprHAT0kbALWZa2Cy3Vw&tms=1592069272&hst=www.canlitv.mobi&ip=193.121.95.23
 #EXTINF:-1 tvg-id="BEIN SPORTS HABER HD-TR" tvg-name="BEIN SPORTS HABER HD-TR" group-title="(*SPOR*) - KARİZMO TV",BEIN SPORTS HABER HD-TR
 https://life.tvizlehd.com/beinsporthaber2.m3u8?tkn=LCY6px5pL85IACyC-0gOkA&tms=1592067984&hst=www.canlitv.vin
 #EXTINF:-1 tvg-id="A SPOR HD-TR" tvg-name="A SPOR HD-TR" group-title="(*SPOR*) - KARİZMO TV",A SPOR HD-TR
 https://trkvz-live.ercdn.net/asporhd/asporhd_720p.m3u8?st=ZaxwdZ2CcGS69m_Y4vZM5w&e=1592098998&SessionID=1.3.500958553.1592053796&StreamGroup=canli-yayin&Site=aspor&DeviceGroup=web
+#EXTINF:-1 tvg-id="SPORTS TV HD-TR" tvg-name="SPORTS TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",SPORTS TV HD-TR
+https://zahir.tvizlehd.com/sportstv.m3u8?tkn=iLQ43qEZarxjRsO3Uc9AIg&tms=1592069320&hst=www.canlitv.mobi
 #EXTINF:-1 tvg-id="FB TV HD-TR" tvg-name="FB TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",FB TV HD-TR
 https://stream-07.ix7.dailymotion.com/sec(1zZZZ1Jh3MWAQUOGa2TxYk0tnFrc6JMer2Zi3ELUO20)/dm/3/x21oo10/s/live-3.m3u8
+#EXTINF:-1 tvg-id="REAL MADRID TV HD-TR" tvg-name="REAL MADRID TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",REAL MADRID TV HD-TR
+https://rmtv24hweblive-lh.akamaihd.net/i/rmtv24hwebes_1@300661/index_3_av-p.m3u8?sd=10&rebase=on
+#EXTINF:-1 tvg-id="TJK TV HD-TR" tvg-name="TJK TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",TJK TV HD-TR
+https://master.tvizlehd.com/tjktv.m3u8?tkn=uKQUaWEFnJBG6QewgOw2Sw&tms=1592069145&hst=www.canlitv.mobi
 
 
+#EXTINF:-1 tvg-id="TRT ÇOCUK HD-TR" tvg-name="TRT ÇOCUK HD-TR" group-title="(*ÇOCUK*) - KARİZMO TV",TRT ÇOCUK HD-TR
+https://tv-trtcocuk.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="CARTOON NETWORK-TR" tvg-name="CARTOON NETWORK-TR" group-title="(*ÇOCUK*) - KARİZMO TV",CARTOON NETWORK-TR
+https://master.tvizlehd.com/cartoon.m3u8?tkn=Uy9W2p9Osisy7szVUCod4w&tms=1592069758&hst=www.canlitv.vin
+#EXTINF:-1 tvg-id="MİNİKA ÇOCUK-TR" tvg-name="MİNİKA ÇOCUK-TR" group-title="(*ÇOCUK*) - KARİZMO TV",MİNİKA ÇOCUK-TR
+https://trkvz-live.ercdn.net/minikagococuk/minikagococuk_576p.m3u8?st=jlnQKZdPyQsYZU70rGSMRA&e=1592100681&SessionID=1.3.360164953.1592055479&StreamGroup=canli-yayin&Site=minikacocuk&DeviceGroup=web
+#EXTINF:-1 tvg-id="MİNİKA GO-TR" tvg-name="MİNİKA GO-TR" group-title="(*ÇOCUK*) - KARİZMO TV",MİNİKA GO-TR
+https://trkvz-live.ercdn.net/minikago/minikago_576p.m3u8?st=4CQlg5WNT2Cg9ffqy5XCvA&e=1592100820&SessionID=1.3.227821829.1592055619&StreamGroup=canli-yayin&Site=minikago&DeviceGroup=web
+#EXTINF:-1 tvg-id="DİSNEY CHANNEL-TR" tvg-name="DİSNEY CHANNEL-TR" group-title="(*ÇOCUK*) - KARİZMO TV",DİSNEY CHANNEL-TR
+https://life.tvizlehd.com/dcchannel.m3u8?tkn=L38ch6E7Wm9gg84JiK52Yw&tms=1592070155&hst=www.canlitv.vin
+
+
+#EXTINF:-1 tvg-id="TRT BELGESEL HD-TR" tvg-name="TRT BELGESEL HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",TRT BELGESEL HD-TR
+https://mn-nl.mncdn.com/blutv_trtbelgesel/smil:trtbelgesel_hd.smil/chunklist_b3128000.m3u8
+#EXTINF:-1 tvg-id="YABAN TV HD-TR" tvg-name="YABAN TV HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",YABAN TV HD-TR
+https://59cba4d34b678.streamlock.net/live1/yabantv/chunklist_w1522999096.m3u8?hash=7aa4c05427d6029661b152c50abfa1a6
+#EXTINF:-1 tvg-id="ÇİFTÇİ TV HD-TR" tvg-name="ÇİFTÇİ TV HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",ÇİFTÇİ TV HD-TR
+https://r6---sn-cxab5jvh-cg0y.googlevideo.com/videoplayback?expire=1592078053&ei=hdrkXpvMHunM7gOu_KWgBA&ip=193.121.95.23&id=vsNvPknsTVE.0&itag=247&aitags=133%2C134%2C135%2C136%2C137%2C160%2C242%2C243%2C244%2C247%2C248%2C278&source=yt_live_broadcast&requiressl=yes&mh=yA&mm=44%2C29&mn=sn-cxab5jvh-cg0y%2Csn-5hnedn7z&ms=lva%2Crdu&mv=m&mvi=5&pl=16&initcwndbps=1193750&vprv=1&live=1&hang=1&noclen=1&mime=video%2Fwebm&gir=yes&mt=1592056398&fvip=6&keepalive=yes&c=WEB_EMBEDDED_PLAYER&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cvprv%2Clive%2Chang%2Cnoclen%2Cmime%2Cgir&sig=AOq0QJ8wRQIhAOel6KkE1nTeE876StXlMrZKStWeDpDAJWVEkqbbpHSwAiAKrq7zQzRC-YYhEGfG_iET1ERMdIhCHGNm_3AnuomBZw%3D%3D&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=AG3C_xAwRQIhAJpfT3R9j-lMNGvmN-bCrQSnBOfQIf03tTRe_GqZP2I1AiBq-MF4gbu2bZKFSCfSs8LS7ypClmK_W50iWqqElTlpVQ%3D%3D&alr=yes&cpn=h2J2uLSXXtCA1Y9h&cver=20200609&headm=3&rn=1
+
+
+#EXTINF:-1 tvg-id="DİYANET TV HD-TR" tvg-name="DİYANET TV HD-TR" group-title="(*DİNİ*) - KARİZMO TV",DİYANET TV HD-TR
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/S3OIfhLokIb3F_0.m3u8
+#EXTINF:-1 tvg-id="MAKKAH TV HD-TR" tvg-name="MAKKAH TV HD-TR" group-title="(*DİNİ*) - KARİZMO TV",MAKKAH TV HD-TR
+https://r4---sn-cxab5jvh-cg0z.googlevideo.com/videoplayback?expire=1592078353&ei=sdvkXrPMNJOJ1wKNhaOgCg&ip=193.121.95.23&id=7bfQJS5Thec.10&itag=137&aitags=133%2C134%2C135%2C136%2C137%2C160&source=yt_live_broadcast&requiressl=yes&mh=0J&mm=44%2C29&mn=sn-cxab5jvh-cg0z%2Csn-5hnednlr&ms=lva%2Crdu&mv=m&mvi=3&pl=16&initcwndbps=1197500&vprv=1&live=1&hang=1&noclen=1&mime=video%2Fmp4&gir=yes&mt=1592056697&fvip=4&keepalive=yes&c=WEB_EMBEDDED_PLAYER&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cvprv%2Clive%2Chang%2Cnoclen%2Cmime%2Cgir&sig=AOq0QJ8wRQIgMWWi-xM5RtYYSxnbIuyuEWRBgMXiVG0wttNrfCNwhgsCIQDtvNchaLXI5eC2czN3Hi5Ne74DTN_Dszjal-XXsb_XWA%3D%3D&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=AG3C_xAwRQIhAJ03sgTIuQwaBfaHjH3Fn3mlkmeVlcu9Z6w9wgWu8fGvAiA8pxOg4qP3yGW9sj_4AJnfGhpoKm2varKLy8YojsYG-Q%3D%3D
+
+
+#EXTINF:-1 tvg-id="TRT MÜZİK-TR" tvg-name="TRT MÜZİK-TR" group-title="(*MÜZİK*) - KARİZMO TV",TRT MÜZİK-TR
+https://tv-trtmuzik.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="KRAL TV HD-TR" tvg-name="KRAL TV HD-TR" group-title="(*MÜZİK*) - KARİZMO TV",KRAL TV HD-TR
+https://mid5dg6m.rocketcdn.com/kraltv_720/chunklist.m3u8
