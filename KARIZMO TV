@@ -28,12 +28,13 @@ https://jviqfbc2.rocketcdn.com/dmax.smil/chunklist_b1428000_sltur.m3u8
 https://mn-nl.mncdn.com/blutv_teve2/smil:teve2_hd.smil/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-id="A2 TV HD-TR" tvg-name="A2 TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",A2 TV HD
 https://mn-nl.mncdn.com/blutv_a2/smil:a2_hd.smil/chunklist_b3128000.m3u8
+#EXTINF:-1 tvg-id="SHOW MAX TV HD-TR" tvg-name="SHOW MAX TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",SHOW MAX TV HD
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1590277700/ei/5GHJXtToKpGr1wKe7ojgDw/ip/78.46.137.84/id/QGKEr90CdLg.5/itag/95/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/goi/160/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D136/hls_chunk_host/r1---sn-4g5e6nzs.googlevideo.com/playlist_duration/30/manifest_duration/30/gcr/de/vprv/1/playlist_type/DVR/initcwndbps/5280/mh/h6/mm/44/mn/sn-4g5e6nzs/ms/lva/mv/m/mvi/0/pl/24/dover/11/keepalive/yes/mt/1590256038/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,goi,sgoap,sgovp,playlist_duration,manifest_duration,gcr,vprv,playlist_type/sig/AOq0QJ8wRgIhANOrBq_OSgniCnBkY3KxqLJbhpATnkxAKXyh9uKqwzvyAiEA3T2dENgL1Im4dOOy4BtA2ETRJYtvnSny4hBmWZ_Cw-A%3D/lsparams/hls_chunk_host,initcwndbps,mh,mm,mn,ms,mv,mvi,pl/lsig/AG3C_xAwRAIga7pLKZoc2ZCWWXWXdvYY2-chgZXQcMTEQoMjRREMp30CIFEMVoZXXa7kQxMWw59UaV1gSyxxjoCYF-fxMufSsfZG/playlist/index.m3u8
 #EXTINF:-1 tvg-id="TV8.5 HD-TR" tvg-name="TV8.5 HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TV8.5 HD
 https://mn-nl.mncdn.com/blutv_tv8_5/smil:tv8_5_hd.smil/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-id="TLC TV HD-TR" tvg-name="TLC TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TLC TV HD
 https://pa9agxjg.rocketcdn.com/tlctv.smil/chunklist_b2328000_sltur.m3u8
-#EXTINF:-1 tvg-id="TRT WORLD HD-TR" tvg-name="TRT WORLD HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TRT WORLD HD
-http://tv-trtworld.live.trt.com.tr/master_720.m3u8
+
 
 
 #EXTINF:-1 tvg-id="TRT HABER HD-TR" tvg-name="TRT HABER HD-TR" group-title="(*HABER*) - KARİZMO TV",TRT HABER HD
@@ -74,17 +75,21 @@ http://mecliscanlitv-lh.akamaihd.net/i/MECLISTV_1@127503/index_1200_av-b.m3u8?sd
 https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="A NEWS HD-TR" tvg-name="A NEWS HD-TR" group-title="(*HABER*) - KARİZMO TV",A NEWS HD
 ttp://trkvz-live.ercdn.net/anewshd/anewshd_720p.m3u8?st=Bw1M8xyvYwzFtFWc1biE9g&e=1592134367&SessionID=1.3.849135047.1592089166&StreamGroup=canli-yayin&Site=anews&DeviceGroup=web
+#EXTINF:-1 tvg-id="TRT WORLD HD-TR" tvg-name="TRT WORLD HD-TR" group-title="(*HABER*) - KARİZMO TV",TRT WORLD HD
+http://tv-trtworld.live.trt.com.tr/master_720.m3u8
+
+
 
 #EXTINF:-1 tvg-id="TRT SPOR HD-TR" tvg-name="TRT SPOR HD-TR" group-title="(*SPOR*) - KARİZMO TV",TRT SPOR HD
 http://iptvmasterlink.dyndns.org:8080/Entry/trtsporhd_yeni/index.m3u8
 #EXTINF:-1 tvg-id="TRT SPOR 2 HD-TR" tvg-name="TRT SPOR 2 HD-TR" group-title="(*SPOR*) - KARİZMO TV",TRT SPOR 2 HD
 https://hafiz.tvizlehd.com/trtspor2-28459.ts?tkn=e5sprHAT0kbALWZa2Cy3Vw&tms=1592069272&hst=www.canlitv.mobi&ip=193.121.95.23
-#EXTINF:-1 tvg-id="BEIN SPORTS HABER HD-TR" tvg-name="BEIN SPORTS HABER HD-TR" group-title="(*SPOR*) - KARİZMO TV",BEIN SPORTS HABER HD
-https://life.tvizlehd.com/beinsporthaber2.m3u8?tkn=LCY6px5pL85IACyC-0gOkA&tms=1592067984&hst=www.canlitv.vin
+#EXTINF:-1 tvg-id="BEIN SPORTS HABER-TR" tvg-name="BEIN SPORTS HABER-TR" group-title="(*SPOR*) - KARİZMO TV",BEIN SPORTS HABER
+https://joker.tvizlehd.com/beinsporthaber2.m3u8?tkn=V4Asya1rS0wt3152nIUPTA&tms=1592103806&hst=www.canlitv.vin
 #EXTINF:-1 tvg-id="A SPOR HD-TR" tvg-name="A SPOR HD-TR" group-title="(*SPOR*) - KARİZMO TV",A SPOR HD
 https://trkvz-live.ercdn.net/asporhd/asporhd_720p.m3u8?st=ZaxwdZ2CcGS69m_Y4vZM5w&e=1592098998&SessionID=1.3.500958553.1592053796&StreamGroup=canli-yayin&Site=aspor&DeviceGroup=web
 #EXTINF:-1 tvg-id="SPORTS TV HD-TR" tvg-name="SPORTS TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",SPORTS TV HD
-https://zahir.tvizlehd.com/sportstv.m3u8?tkn=iLQ43qEZarxjRsO3Uc9AIg&tms=1592069320&hst=www.canlitv.mobi
+http://live.sportstv.com.tr/hls/low/sportstv_fhd/index.m3u8
 #EXTINF:-1 tvg-id="FB TV HD-TR" tvg-name="FB TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",FB TV HD
 https://stream-07.ix7.dailymotion.com/sec(1zZZZ1Jh3MWAQUOGa2TxYk0tnFrc6JMer2Zi3ELUO20)/dm/3/x21oo10/s/live-3.m3u8
 #EXTINF:-1 tvg-id="REAL MADRID TV HD-TR" tvg-name="REAL MADRID TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",REAL MADRID TV HD
