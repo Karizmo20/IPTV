@@ -59,6 +59,8 @@ https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/chunklist_b896000.m3u8
 https://live.kanal7.com/live/ulkeTvLiveDesktop/72325.ts
 #EXTINF:-1 tvg-id="AKİT TV HD-TR" tvg-name="AKİT TV HD-TR" group-title="(*HABER*) - KARİZMO TV",AKİT TV HD
 https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8
+#EXTINF:-1 tvg-id="TVNET HD-TR" tvg-name="TVNET HD-TR" group-title="(*HABER*) - KARİZMO TV",TVNET HD
+https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="TV100 HD-TR" tvg-name="TV100 HD-TR" group-title="(*HABER*) - KARİZMO TV",TV100 HD
 https://joker.tvizlehd.com/tv100.m3u8?tkn=NtFsQNK8fpLg3x3rz4aMrw&tms=1592102421&hst=www.canlitv.vin
 #EXTINF:-1 tvg-id="KRT TV HD-TR" tvg-name="KRT TV HD-TR" group-title="(*HABER*) - KARİZMO TV",KRT TV HD
@@ -69,14 +71,16 @@ https://mn-nl.mncdn.com/blutv_tgrthaber/smil:tgrthaber_hd.smil/chunklist_b206400
 http://ch.canlitvlive.site/tv5/live.m3u8?tkn=CpwJOwcbS10o2uf4IUUZ_Q&tms=1590276995
 #EXTINF:-1 tvg-id="BLOOMBERG HT HD-TR" tvg-name="BLOOMBERG HT HD-TR" group-title="(*HABER*) - KARİZMO TV",BLOOMBERG HT HD
 https://mn-nl.mncdn.com/blutv_bloomberght/smil:bloomberght_hd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="EKOTÜRK TV-TR" tvg-name="EKOTÜRK TV-TR" group-title="(*HABER*) - KARİZMO TV",EKOTÜRK TV
+https://mn-nl.mncdn.com/blutv_ekoturk/smil:ekoturk_sd.smil/chunklist_b2064000.m3u8
 #EXTINF:-1 tvg-id="TBMM TV-TR" tvg-name="TBMM TV-TR" group-title="(*HABER*) - KARİZMO TV",TBMM TV
 http://mecliscanlitv-lh.akamaihd.net/i/MECLISTV_1@127503/index_1200_av-b.m3u8?sd=10&rebase=on
-#EXTINF:-1 tvg-id="TVNET HD-TR" tvg-name="TVNET HD-TR" group-title="(*HABER*) - KARİZMO TV",TVNET HD
-https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8
 #EXTINF:-1 tvg-id="A NEWS HD-TR" tvg-name="A NEWS HD-TR" group-title="(*HABER*) - KARİZMO TV",A NEWS HD
 ttp://trkvz-live.ercdn.net/anewshd/anewshd_720p.m3u8?st=Bw1M8xyvYwzFtFWc1biE9g&e=1592134367&SessionID=1.3.849135047.1592089166&StreamGroup=canli-yayin&Site=anews&DeviceGroup=web
 #EXTINF:-1 tvg-id="TRT WORLD HD-TR" tvg-name="TRT WORLD HD-TR" group-title="(*HABER*) - KARİZMO TV",TRT WORLD HD
 http://tv-trtworld.live.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="TRT ARABİ HD-TR" tvg-name="TRT ARABİ HD-TR" group-title="(*HABER*) - KARİZMO TV",TRT ARABİ HD
+https://mn-nl.mncdn.com/blutv_trtarapca/smil:trtarapca_hd.smil/playlist.m3u8
 
 
 
@@ -90,6 +94,8 @@ https://joker.tvizlehd.com/beinsporthaber2.m3u8?tkn=V4Asya1rS0wt3152nIUPTA&tms=1
 https://trkvz-live.ercdn.net/asporhd/asporhd_720p.m3u8?st=ZaxwdZ2CcGS69m_Y4vZM5w&e=1592098998&SessionID=1.3.500958553.1592053796&StreamGroup=canli-yayin&Site=aspor&DeviceGroup=web
 #EXTINF:-1 tvg-id="SPORTS TV HD-TR" tvg-name="SPORTS TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",SPORTS TV HD
 http://live.sportstv.com.tr/hls/low/sportstv_fhd/index.m3u8
+#EXTINF:-1 tvg-id="FANATİK TV HD-TR" tvg-name="FANATİK TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",FANATİK TV HD
+https://fanatik-live.ercdn.net/fanatik/fanatik_720p.m3u8
 #EXTINF:-1 tvg-id="FB TV HD-TR" tvg-name="FB TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",FB TV HD
 https://stream-07.ix7.dailymotion.com/sec(1zZZZ1Jh3MWAQUOGa2TxYk0tnFrc6JMer2Zi3ELUO20)/dm/3/x21oo10/s/live-3.m3u8
 #EXTINF:-1 tvg-id="REAL MADRID TV HD-TR" tvg-name="REAL MADRID TV HD-TR" group-title="(*SPOR*) - KARİZMO TV",REAL MADRID TV HD
