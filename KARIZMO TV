@@ -6,7 +6,32 @@ https://tv-trt1.live.trt.com.tr/master_720.m3u8
 https://tv-trt2-ts.live.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV HD-TR" tvg-name="ATV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",ATV HD
 http://stream-7b694ce7e.nmbs.top/m3u/Turkish/3a6031a0e6.m3u8
+#EXTINF:-1 tvg-id="KANAL D HD-TR" tvg-name="KANAL D HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",KANAL D HD
+https://soledge13.duhnet.tv//S2/HLS_LIVE/kanaldnp/track_4_1250/fragment_1250_2020_06_13_11_57_48_20351505.ts
 #EXTINF:-1 tvg-id="STAR TV HD-TR" tvg-name="STAR TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",STAR TV HD
 https://streams.livetv.az/turk/star_stream/chunks.m3u8?nimblesessionid=185491327
-#EXTINF:-1 tvg-id="HABERTÜRK HD-TR" tvg-name="HABERTÜRK HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",HABERTÜRK HD
-https://ciner-live.ercdn.net/haberturk/haberturk_720p.m3u8?e=1592054850&st=W2crzgTUEW6Hogi_ppZPHA&tv=1
+#EXTINF:-1 tvg-id="SHOW TV HD-TR" tvg-name="SHOW TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",SHOW TV HD
+https://hafiz.tvizlehd.com/showtv.m3u8?tkn=S5zUAtyO448cgVX_FyhQgA&tms=1592063988&hst=www.canlitv.mobi
+#EXTINF:-1 tvg-id="TV8 HD-TR" tvg-name="TV8 HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TV8 HD
+https://life.tvizlehd.com/tv8.m3u8?tkn=LELOmHWjBF3Aj30jHGjMnA&tms=1592064216&hst=www.canlitv.mobi
+#EXTINF:-1 tvg-id="FOX TV HD-TR" tvg-name="FOX TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",FOX TV HD
+https://master.tvizlehd.com/foxtv.m3u8?tkn=a-d504VKLlU7B5h17ry0Ng&tms=1592064352&hst=www.canlitv.mobi
+#EXTINF:-1 tvg-id="KANAL 7 HD-TR" tvg-name="KANAL 7 HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",KANAL 7 HD
+https://master.tvizlehd.com/kanal7.m3u8?tkn=lrqDQK9DCPJ4mjqG35a4eg&tms=1592064458&hst=www.canlitv.mobi
+#EXTINF:-1 tvg-id="BEYAZ TV HD-TR" tvg-name="BEYAZ TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",BEYAZ TV HD
+https://stream-06.dc3.dailymotion.com/sec(q7jSYiQNk7E3c--qnkaEzDi6SNddlHaa3l5meldTv0o)/dm/3/x4kopfq/d/live-3.m3u8
+#EXTINF:-1 tvg-id="TV 360 HD-TR" tvg-name="TV 360 HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TV 360 HD
+https://stream-06.dc3.dailymotion.com/sec(4wsleh6emjMKklQV7OTPyGx_kX8ptrw_nd7aURmU1G0)/dm/3/x648uq8/s/live-3.m3u8
+#EXTINF:-1 tvg-id="AKİT TV HD-TR" tvg-name="AKİT TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",AKİT TV HD
+https://akittv-live.ercdn.net/akittv/akittv_720p.m3u8
+#EXTINF:-1 tvg-id="D MAX HD-TR" tvg-name="D MAX HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",D MAX HD
+https://jviqfbc2.rocketcdn.com/dmax.smil/chunklist_b1428000_sltur.m3u8
+#EXTINF:-1 tvg-id="TEVE 2 HD-TR" tvg-name="TEVE 2 HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TEVE 2 HD
+https://zahir.tvizlehd.com/teve2.m3u8?tkn=zCm9MHsUs60lUCq9_T0ykQ&tms=1592065067&hst=www.canlitv.mobi
+#EXTINF:-1 tvg-id="A2 TV HD-TR" tvg-name="A2 TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",A2 TV HD
+https://trkvz-live.ercdn.net/a2tv/a2tv_720p.m3u8?st=QU1jrT4YqJ9JHaJRl5CYww&e=1592096182&SessionID=1.3.421757415.1592050980&StreamGroup=canli-yayin&Site=&DeviceGroup=web&referrerSiteId=0fe2a405-8afa-4238-b429-e5f96aec3a5c
+#EXTINF:-1 tvg-id="TV8.5 HD-TR" tvg-name="TV8.5 HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TV8.5 HD
+https://zahir.tvizlehd.com/tv85360.m3u8?tkn=Vnw4v2n9nH_HhaeBjNCtTw&tms=1592065530&hst=www.canlitv.vin
+#EXTINF:-1 tvg-id="TLC TV HD-TR" tvg-name="TLC TV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",TLC TV HD
+https://pa9agxjg.rocketcdn.com/tlctv.smil/chunklist_b2328000_sltur.m3u8
+
