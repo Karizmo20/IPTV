@@ -6,3 +6,5 @@ https://tv-trt1.live.trt.com.tr/master_720.m3u8
 https://tv-trt2-ts.live.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV HD-TR" tvg-name="ATV HD-TR" group-title="(*ULUSAL*) - KARİZMO TV",ATV HD
 http://stream-7b694ce7e.nmbs.top/m3u/Turkish/3a6031a0e6.m3u8
+#EXTINF:-1 tvg-id="STAR TV-TR" tvg-name="STAR TV-TR" group-title="(*ULUSAL*) - KARİZMO TV",STAR TV HD
+https://dcbxz3n4.rocketcdn.com/v_r2/init.mp4?token=6qBRjE6nWppKWRf36Szm4Q&expires=1592016638
