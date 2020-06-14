@@ -114,20 +114,48 @@ https://trkvz-live.ercdn.net/minikagococuk/minikagococuk_576p.m3u8?st=jlnQKZdPyQ
 https://trkvz-live.ercdn.net/minikago/minikago_576p.m3u8?st=4CQlg5WNT2Cg9ffqy5XCvA&e=1592100820&SessionID=1.3.227821829.1592055619&StreamGroup=canli-yayin&Site=minikago&DeviceGroup=web
 #EXTINF:-1 tvg-id="DİSNEY CHANNEL-TR" tvg-name="DİSNEY CHANNEL-TR" group-title="(*ÇOCUK*) - KARİZMO TV",DİSNEY CHANNEL
 https://life.tvizlehd.com/dcchannel.m3u8?tkn=L38ch6E7Wm9gg84JiK52Yw&tms=1592070155&hst=www.canlitv.vin
+#EXTINF:-1 tvg-id="TOM & JERRY TV-TR" tvg-name="TOM & JERRY TV-TR" group-title="(*ÇOCUK*) - KARİZMO TV",TOM & JERRY TV
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1590277713/ei/8WHJXvvZDIuO1gLwupXgAQ/ip/78.46.137.84/id/BRkQ-ZGiNbc.1/itag/95/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/goi/160/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D136/hls_chunk_host/r3---sn-4g5e6nzs.googlevideo.com/playlist_duration/30/manifest_duration/30/vprv/1/playlist_type/DVR/initcwndbps/5280/mh/5F/mm/44/mn/sn-4g5e6nzs/ms/lva/mv/m/mvi/2/pl/24/dover/11/keepalive/yes/mt/1590256038/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,goi,sgoap,sgovp,playlist_duration,manifest_duration,vprv,playlist_type/sig/AOq0QJ8wRQIgbp3oVbwHyN84gJXE3iNfm4-lAfBqPZSEDh6zKoyT0FMCIQCe6_eBVknUC7LWiBgsQ5XqT26J4pFPv56gozn4GLkamg%3D%3D/lsparams/hls_chunk_host,initcwndbps,mh,mm,mn,ms,mv,mvi,pl/lsig/AG3C_xAwRgIhAKs5BtFXivuzBOVU2ntHmgOS3XTSZ5ZVUHCo21wLOdXjAiEAnNn0bQMBj-4MIcsFhhxXn0miGopsE6zTGl3pUiVonwA%3D/playlist/index.m3u8
+#EXTINF:-1 tvg-id="MR.BEAN TV-TR" tvg-name="MR.BEAN TV-TR" group-title="(*ÇOCUK*) - KARİZMO TV",MR.BEAN TV
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1590277711/ei/72HJXvetHdXE7gO5
 
 
 #EXTINF:-1 tvg-id="TRT BELGESEL HD-TR" tvg-name="TRT BELGESEL HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",TRT BELGESEL HD
 https://mn-nl.mncdn.com/blutv_trtbelgesel/smil:trtbelgesel_hd.smil/chunklist_b3128000.m3u8
+#EXTINF:-1 tvg-id="TGRT BELGESEL-TR" tvg-name="TGRT BELGESEL-TR" group-title="(*BELGESEL*) - KARİZMO TV",TGRT BELGESEL
+https://master.tvizlehd.com/tgrtbelgesel.m3u8?tkn=jdI59WV1mUSKcLDhH9t26Q&tms=1592106702&hst=www.canlitv.vin
 #EXTINF:-1 tvg-id="YABAN TV HD-TR" tvg-name="YABAN TV HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",YABAN TV HD
-https://59cba4d34b678.streamlock.net/live1/yabantv/chunklist_w1522999096.m3u8?hash=7aa4c05427d6029661b152c50abfa1a6
+https://59cba4d34b678.streamlock.net/live1/yabantv/playlist.m3u8
+#EXTINF:-1 tvg-id="AV TV-TR" tvg-name="AV TV-TR" group-title="(*BELGESEL*) - KARİZMO TV",AV TV
+https://waw2.artiyerelmedya.net/avtv/bant1/chunks.m3u8?nimblesessionid=41629809
 #EXTINF:-1 tvg-id="ÇİFTÇİ TV HD-TR" tvg-name="ÇİFTÇİ TV HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",ÇİFTÇİ TV HD
-https://r6---sn-cxab5jvh-cg0y.googlevideo.com/videoplayback?expire=1592078053&ei=hdrkXpvMHunM7gOu_KWgBA&ip=193.121.95.23&id=vsNvPknsTVE.0&itag=247&aitags=133%2C134%2C135%2C136%2C137%2C160%2C242%2C243%2C244%2C247%2C248%2C278&source=yt_live_broadcast&requiressl=yes&mh=yA&mm=44%2C29&mn=sn-cxab5jvh-cg0y%2Csn-5hnedn7z&ms=lva%2Crdu&mv=m&mvi=5&pl=16&initcwndbps=1193750&vprv=1&live=1&hang=1&noclen=1&mime=video%2Fwebm&gir=yes&mt=1592056398&fvip=6&keepalive=yes&c=WEB_EMBEDDED_PLAYER&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cvprv%2Clive%2Chang%2Cnoclen%2Cmime%2Cgir&sig=AOq0QJ8wRQIhAOel6KkE1nTeE876StXlMrZKStWeDpDAJWVEkqbbpHSwAiAKrq7zQzRC-YYhEGfG_iET1ERMdIhCHGNm_3AnuomBZw%3D%3D&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=AG3C_xAwRQIhAJpfT3R9j-lMNGvmN-bCrQSnBOfQIf03tTRe_GqZP2I1AiBq-MF4gbu2bZKFSCfSs8LS7ypClmK_W50iWqqElTlpVQ%3D%3D&alr=yes&cpn=h2J2uLSXXtCA1Y9h&cver=20200609&headm=3&rn=1
+http://stream.taksimbilisim.com:1935/ciftcitv/smil:ciftcitv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KÖY TV HD-TR" tvg-name="KÖY TV HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",KÖY TV HD
+https://59cba4d34b678.streamlock.net/canlitv/koytv/playlist.m3u8
+#EXTINF:-1 tvg-id="TARIM TV HD-TR" tvg-name="TARIM TV HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",TARIM TV HD
+https://cf.yayin.tv.tr/asset/7Gx7kEbk/playlist.m3u8
+#EXTINF:-1 tvg-id="AGRO TV-TR" tvg-name="AGRO TV-TR" group-title="(*BELGESEL*) - KARİZMO TV",AGRO TV
+https://zahir.tvizlehd.com/agrotv.m3u8?tkn=VT7b_XxSVPKt8S3ly5R-lQ&tms=1592106858&hst=www.canlitv.vin
+#EXTINF:-1 tvg-id="NAT GEO HD-TR" tvg-name="NAT GEO HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",NAT GEO HD
+http://stream-7b694ce7e.nmbs.top/m3u/Turkish/ecd01935fe.m3u8
+#EXTINF:-1 tvg-id="DISCOVERY CHANNEL HD-TR" tvg-name="DISCOVERY CHANNEL HD-TR" group-title="(*BELGESEL*) - KARİZMO TV",DISCOVERY CHANNEL HD
+http://stream-7b694ce7e.nmbs.top/m3u/Turkish/1b7a22d1b2.m3u8
+#EXTINF:-1 tvg-id="HISTORY TV-TR" tvg-name="HISTORY TV-TR" group-title="(*BELGESEL*) - KARİZMO TV",HISTORY TV
+http://stream-7b694ce7e.nmbs.top/m3u/Turkish/f057e133f9.m3u8
 
 
 #EXTINF:-1 tvg-id="DİYANET TV HD-TR" tvg-name="DİYANET TV HD-TR" group-title="(*DİNİ*) - KARİZMO TV",DİYANET TV HD
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/S3OIfhLokIb3F_0.m3u8
 #EXTINF:-1 tvg-id="MAKKAH TV HD-TR" tvg-name="MAKKAH TV HD-TR" group-title="(*DİNİ*) - KARİZMO TV",MAKKAH TV HD
 https://r4---sn-cxab5jvh-cg0z.googlevideo.com/videoplayback?expire=1592078353&ei=sdvkXrPMNJOJ1wKNhaOgCg&ip=193.121.95.23&id=7bfQJS5Thec.10&itag=137&aitags=133%2C134%2C135%2C136%2C137%2C160&source=yt_live_broadcast&requiressl=yes&mh=0J&mm=44%2C29&mn=sn-cxab5jvh-cg0z%2Csn-5hnednlr&ms=lva%2Crdu&mv=m&mvi=3&pl=16&initcwndbps=1197500&vprv=1&live=1&hang=1&noclen=1&mime=video%2Fmp4&gir=yes&mt=1592056697&fvip=4&keepalive=yes&c=WEB_EMBEDDED_PLAYER&sparams=expire%2Cei%2Cip%2Cid%2Caitags%2Csource%2Crequiressl%2Cvprv%2Clive%2Chang%2Cnoclen%2Cmime%2Cgir&sig=AOq0QJ8wRQIgMWWi-xM5RtYYSxnbIuyuEWRBgMXiVG0wttNrfCNwhgsCIQDtvNchaLXI5eC2czN3Hi5Ne74DTN_Dszjal-XXsb_XWA%3D%3D&lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&lsig=AG3C_xAwRQIhAJ03sgTIuQwaBfaHjH3Fn3mlkmeVlcu9Z6w9wgWu8fGvAiA8pxOg4qP3yGW9sj_4AJnfGhpoKm2varKLy8YojsYG-Q%3D%3D
+#EXTINF:-1 tvg-id="MADINAH TV HD-TR" tvg-name="MADINAH TV HD-TR" group-title="(*DİNİ*) - KARİZMO TV",MADINAH TV HD
+https://bozztv.com/36bay2/gin/giniko_saudisunnah_900kb_36bay2/index.m3u8
+EXTINF:-1 tvg-id="KUDÜS TV-TR" tvg-name="KUDÜS TV-TR" group-title="(*DİNİ*) - KARİZMO TV",KUDÜS TV
+https://yayin.kudustv.com/981680400/kudustv/playlist.m3u8
+#EXTINF:-1 tvg-id="LALEGÜL TV-TR" tvg-name="LALEGÜL TV-TR" group-title="(*DİNİ*) - KARİZMO TV",LALEGÜL TV
+http://lalegultv.netmedya.net/hls/lalegultv.m3u8
+#EXTINF:-1 tvg-id="SEMERKAND TV-TR" tvg-name="SEMERKAND TV-TR" group-title="(*DİNİ*) - KARİZMO TV",SEMERKAND TV
+https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/chunklist_b500000.m3u8?md5=IAfTfiAsveXgiAUU-ttnCQ&expires=1592179619
 
 
 #EXTINF:-1 tvg-id="TRT MÜZİK-TR" tvg-name="TRT MÜZİK-TR" group-title="(*MÜZİK*) - KARİZMO TV",TRT MÜZİK
