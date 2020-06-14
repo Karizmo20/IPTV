@@ -162,3 +162,13 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d91
 https://tv-trtmuzik.live.trt.com.tr/master_720.m3u8
 #EXTINF:-1 tvg-id="KRAL TV HD-TR" tvg-name="KRAL TV HD-TR" group-title="(*MÜZİK*) - KARİZMO TV",KRAL TV HD
 https://mid5dg6m.rocketcdn.com/kraltv_720/chunklist.m3u8
+#EXTINF:-1 tvg-id="KRAL POP HD-TR" tvg-name="KRAL POP HD-TR" group-title="(*MÜZİK*) - KARİZMO TV",KRAL POP HD
+https://bqgsd19q.rocketcdn.com/kralpop_720/chunklist.m3u8
+#EXTINF:-1 tvg-id="DREAM TÜRK-TR" tvg-name="DREAM TÜRK-TR" group-title="(*MÜZİK*) - KARİZMO TV",DREAM TÜRK
+https://hafiz.tvizlehd.com/dreamturk.m3u8?tkn=LIvP6jZx0oZXqXRlOmiYMw&tms=1592108608&hst=www.canlitv.vin
+#EXTINF:-1 tvg-id="POWER TÜRK TV-TR" tvg-name="POWER TÜRK TV-TR" group-title="(*MÜZİK*) - KARİZMO TV",POWER TÜRK TV
+http://livetv.powerapp.com.tr/powerturktv/powerturkhd.smil/chunklist_b1428000_sltur.m3u8
+#EXTINF:-1 tvg-id="NR1 TÜRK TV-TR" tvg-name="NR1 TÜRK TV-TR" group-title="(*MÜZİK*) - KARİZMO TV",NR1 TÜRK TV
+https://life.tvizlehd.com/nr1turktv.m3u8?tkn=0LgnNPwpXxxUwx608O-CSQ&tms=1592108831&hst=www.canlitv.vin
+#EXTINF:-1 tvg-id="VATAN TV-TR" tvg-name="VATAN TV-TR" group-title="(*MÜZİK*) - KARİZMO TV",VATAN TV
+https://zahir.tvizlehd.com/vatantv.m3u8?tkn=3Gy8DoN0uh_lqAQJaEwE-A&tms=1592108931&hst=www.canlitv.vin
