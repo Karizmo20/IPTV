@@ -1,7 +1,7 @@
 #EXTM3U #ULUSAL ve SPOR KANALLARI İÇERİR | 222055 TV#
 
 
-#EXTINF:-1,TR| https://www.mupload.nl/img/a3cm2jz157d.png group-title="[ULUSAL KANALLAR]",222055 TV
+#EXTINF:-1,TR| tvg-logo="https://www.mupload.nl/img/a3cm2jz157d.png" group-title="[ULUSAL KANALLAR]",222055 TV
 https://www.mupload.nl/img/a3cm2jz157d.png
 #EXTINF:-1,TR| group-title="[ULUSAL KANALLAR]",COVID-19 INFORMATION
 http://tvtv.pro:80/basri/basri123/38846
