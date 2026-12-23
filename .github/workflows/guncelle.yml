@@ -1,0 +1,52 @@
+name: M3U guncelle
+
+on:
+  schedule:
+    # Günde 4 kez (her 6 saatte bir) güncelle
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: iptv-m3u-guncelle
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Bağımlılıkları kur
+        run: pip install -r requirements.txt
+
+      - name: Listeyi oluştur, EPG eşleştir ve doğrula
+        env:
+          IPTV_PROXY_URL: ${{ secrets.IPTV_PROXY_URL }}
+          IPTV_PROXY_MODE: ${{ vars.IPTV_PROXY_MODE || 'auto' }}
+        run: python olustur.py
+
+      - name: Değişiklikleri kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add turk.m3u
+          if ! git diff --cached --quiet; then
+            git commit -m "Liste guncellendi ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          else
+            echo "turk.m3u değişmedi, commit atlandı."
+          fi
+
+      - name: GitHub Pages derlemesini tetikle
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds || true
+        env:
+          GH_TOKEN: ${{ github.token }}
