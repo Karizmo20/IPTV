@@ -305,7 +305,7 @@ def ana() -> int:
     aktif_proxy_url = config.PROXY_URL if proxy_aktif else ""
     log(f"Proxy durumu [{config.PROXY_MODU}]: {proxy_durum_mesaji}")
 
-    with oturum_olustur(tekrar_sayisi=1) as oturum:
+    with oturum_olustur() as oturum:
         id_havuzu: dict[str, list[AkisAdayi]] = {}
         ad_havuzu: dict[str, list[AkisAdayi]] = {}
         ozel_kanallar: list[tuple[str, AkisAdayi]] = []
