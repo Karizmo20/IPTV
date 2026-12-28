@@ -79,3 +79,7 @@ https://yayin1.canlitv.fun/canlitv/yabantv.stream/playlist.m3u8?hash=7c0872b9f22
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 tvg-id="KANAL.26.tr" tvg-name="Kanal 26" tvg-logo="https://i.imgur.com/Mr7XPii.png" group-title="Ulusal",Kanal 26
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
+#EXTINF:-1 tvg-id="BABY.TV.tr" tvg-name="BabyTV Turkiye" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Diğer",BabyTV Turkiye
+https://saran-live.ercdn.net/babytv/index.m3u8
+#EXTINF:-1 tvg-id="ESTV.tr" tvg-name="ES TV" tvg-logo="https://i.imgur.com/epAEBrp.png" group-title="Diğer",ES TV
+https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
