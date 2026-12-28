@@ -8,6 +8,7 @@ import io
 import os
 import re
 import sys
+import time
 import urllib.parse
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -27,8 +28,13 @@ from kontrol import (
 
 TVG_ID_RE = re.compile(r'tvg-id="([^"]*)"', re.IGNORECASE)
 TVG_LOGO_RE = re.compile(r'tvg-logo="([^"]*)"', re.IGNORECASE)
+GROUP_TITLE_RE = re.compile(r'group-title="([^"]*)"', re.IGNORECASE)
 PARANTEZ_RE = re.compile(r"\s*(\(\d+p\)|\[[^\]]*\])")
 TURKCE_MAP = str.maketrans("çğıöşüÇĞİÖŞÜ", "cgiosuCGIOSU")
+
+
+def log(mesaj: str) -> None:
+    print(mesaj, flush=True)
 
 
 def metin_sadelestir(metin: str) -> str:
@@ -54,6 +60,11 @@ def logo_ayikla(extinf: str) -> str:
     return eslesme.group(1).strip() if eslesme else ""
 
 
+def group_title_ayikla(extinf: str) -> str:
+    eslesme = GROUP_TITLE_RE.search(extinf)
+    return eslesme.group(1).strip() if eslesme else ""
+
+
 def kanal_adi_temizle(extinf: str) -> str:
     ham_ad = extinf.split(",", 1)[-1].strip() if "," in extinf else ""
     return PARANTEZ_RE.sub("", ham_ad).strip()
@@ -64,7 +75,7 @@ def m3u_ayristir(
     kaynak_adi: str,
     ozel_mi: bool = False,
 ) -> list[tuple[str, str, AkisAdayi]]:
-    """M3U içeriğini güvenle ayrıştırır; tvg-id eksikse bile çökmez, tüm adayları korur."""
+    """M3U içeriğini güvenle ayrıştırır; tvg-id boş olsa bile özel kanalları korur."""
     kayitlar: list[tuple[str, str, AkisAdayi]] = []
     baslik: str | None = None
     extvlcopt: list[str] = []
@@ -99,6 +110,7 @@ def m3u_ayristir(
         _, kok = tvg_id_ayikla(baslik)
         ad = kanal_adi_temizle(baslik)
         sade_ad = metin_sadelestir(ad)
+        etkin_kok = kok or (sade_ad if ozel_mi else "")
         aday = AkisAdayi(
             url=url,
             baslik=baslik,
@@ -107,7 +119,7 @@ def m3u_ayristir(
             ozel_mi=ozel_mi,
             kontrol_atla=kontrol_atla or (ozel_mi and ".ev" in baslik),
         )
-        kayitlar.append((kok.lower(), sade_ad, aday))
+        kayitlar.append((etkin_kok.lower(), sade_ad, aday))
         baslik = None
         extvlcopt = []
         kontrol_atla = False
@@ -115,70 +127,103 @@ def m3u_ayristir(
     return kayitlar
 
 
-def url_indir(oturum: requests.Session, url: str, zaman_asimi: int | None = None) -> bytes:
+def metin_indir(oturum: requests.Session, url: str, maks_mb: int = 15) -> str:
+    """Metin kaynaklarını toplam süre ve boyut sınırıyla güvenli indirir."""
+    bitis = time.monotonic() + min(config.KAYNAK_ZAMAN_ASIMI, 20)
+    maks_bayt = maks_mb * 1024 * 1024
     try:
-        yanit = oturum.get(
+        with oturum.get(
             url,
             headers={"User-Agent": config.TARAYICI_USER_AGENT},
-            timeout=zaman_asimi or config.KAYNAK_ZAMAN_ASIMI,
-        )
-        yanit.raise_for_status()
-        return yanit.content
+            timeout=(8, 12),
+            stream=True,
+        ) as yanit:
+            yanit.raise_for_status()
+            tampon = bytearray()
+            for parca in yanit.iter_content(chunk_size=65536):
+                if parca:
+                    tampon.extend(parca)
+                if len(tampon) >= maks_bayt or time.monotonic() > bitis:
+                    break
+            return bytes(tampon).decode("utf-8-sig", errors="ignore")
     except requests.RequestException as hata:
-        print(f"UYARI: Kaynak indirilemedi ({url}): {hata}", file=sys.stderr)
-        return b""
+        print(f"UYARI: Kaynak indirilemedi ({url}): {hata}", file=sys.stderr, flush=True)
+        return ""
 
 
-def metin_indir(oturum: requests.Session, url: str) -> str:
-    ham = url_indir(oturum, url)
-    return ham.decode("utf-8-sig", errors="ignore") if ham else ""
-
-
-def _xmltv_kanallari_ayristir(ham_veri: bytes) -> dict[str, str]:
+def _epg_kanallari_akistan_oku(oturum: requests.Session, url: str) -> dict[str, str]:
     """
-    XMLTV (.xml veya .xml.gz) dosyasının yalnızca <channel> başlıklarını hızlıca okur.
-    İlk <programme> etiketinde durur; megabaytlarca yayın akışı verisini belleğe yüklemez.
+    XMLTV (.xml veya .xml.gz) dosyasının tamamını indirmeden akıştan okur.
+    İlk <programme> etiketini gördüğü anda bağlantıyı keser (~1-2 saniye sürer).
     """
-    akiskan: io.IOBase = (
-        gzip.GzipFile(fileobj=io.BytesIO(ham_veri))
-        if ham_veri[:2] == b"\x1f\x8b"
-        else io.BytesIO(ham_veri)
-    )
     harita: dict[str, str] = {}
+    bitis = time.monotonic() + min(config.EPG_ZAMAN_ASIMI, 15)
     try:
-        for _, eleman in ET.iterparse(akiskan, events=("end",)):
-            etiket = eleman.tag.rsplit("}", 1)[-1].lower()
-            if etiket == "programme":
-                break
-            if etiket == "channel":
-                kanal_id = (eleman.attrib.get("id") or "").strip()
-                if kanal_id:
-                    harita.setdefault(kanal_id.lower(), kanal_id)
-                    id_kok = re.sub(r"\.[a-z]{2,3}$", "", kanal_id, flags=re.IGNORECASE)
-                    sade_id = metin_sadelestir(id_kok)
-                    if sade_id:
-                        harita.setdefault(sade_id, kanal_id)
-                    for alt in eleman:
-                        if alt.tag.rsplit("}", 1)[-1].lower() == "display-name" and alt.text:
-                            sade = metin_sadelestir(alt.text)
-                            if sade:
-                                harita.setdefault(sade, kanal_id)
-                eleman.clear()
-    except (ET.ParseError, OSError, EOFError):
-        pass
+        with oturum.get(
+            url,
+            headers={"User-Agent": config.TARAYICI_USER_AGENT},
+            timeout=(6, 10),
+            stream=True,
+        ) as yanit:
+            yanit.raise_for_status()
+            ilk_parca = yanit.raw.read(2)
+            if not ilk_parca:
+                return {}
+
+            class _OnEkAkis(io.RawIOBase):
+                def __init__(self, on_ek: bytes, kaynak):
+                    self._on_ek = on_ek
+                    self._kaynak = kaynak
+
+                def readable(self) -> bool:
+                    return True
+
+                def read(self, size: int = -1) -> bytes:
+                    if time.monotonic() > bitis:
+                        raise TimeoutError("EPG okuma süresi aşıldı")
+                    if self._on_ek:
+                        if size < 0 or size >= len(self._on_ek):
+                            veri, self._on_ek = self._on_ek, b""
+                            return veri
+                        veri, self._on_ek = self._on_ek[:size], self._on_ek[size:]
+                        return veri
+                    return self._kaynak.read(size if size > 0 else 16384)
+
+            ham_akis = _OnEkAkis(ilk_parca, yanit.raw)
+            okuyucu: io.IOBase = gzip.GzipFile(fileobj=ham_akis) if ilk_parca == b"\x1f\x8b" else ham_akis
+            for _, eleman in ET.iterparse(okuyucu, events=("end",)):
+                if time.monotonic() > bitis:
+                    break
+                etiket = eleman.tag.rsplit("}", 1)[-1].lower()
+                if etiket == "programme":
+                    break
+                if etiket == "channel":
+                    kanal_id = (eleman.attrib.get("id") or "").strip()
+                    if kanal_id:
+                        harita.setdefault(kanal_id.lower(), kanal_id)
+                        id_kok = re.sub(r"\.[a-z]{2,3}$", "", kanal_id, flags=re.IGNORECASE)
+                        sade_id = metin_sadelestir(id_kok)
+                        if sade_id:
+                            harita.setdefault(sade_id, kanal_id)
+                        for alt in eleman:
+                            if alt.tag.rsplit("}", 1)[-1].lower() == "display-name" and alt.text:
+                                sade = metin_sadelestir(alt.text)
+                                if sade:
+                                    harita.setdefault(sade, kanal_id)
+                    eleman.clear()
+    except Exception as hata:
+        print(f"UYARI: EPG kaynağı okunamadı ({url}): {hata}", file=sys.stderr, flush=True)
     return harita
 
 
 def epg_kaynaklarini_yukle(oturum: requests.Session) -> tuple[list[str], dict[str, str]]:
-    """Aktif EPG XMLTV kaynaklarını doğrular ve kanal ID eşleştirme haritası çıkarır."""
+    """Aktif EPG XMLTV kaynaklarını akıştan hızlıca doğrular ve kanal ID haritası çıkarır."""
     aktif_urller: list[str] = []
     epg_haritasi: dict[str, str] = {}
 
     for url in config.EPG_KAYNAKLARI:
-        ham = url_indir(oturum, url, zaman_asimi=config.EPG_ZAMAN_ASIMI)
-        if not ham:
-            continue
-        bulunan = _xmltv_kanallari_ayristir(ham)
+        log(f"EPG kontrol ediliyor: {url}")
+        bulunan = _epg_kanallari_akistan_oku(oturum, url)
         if bulunan:
             aktif_urller.append(url)
             for anahtar, kanal_id in bulunan.items():
@@ -253,12 +298,14 @@ def extinf_olustur(
 
 
 def ana() -> int:
+    baslangic = time.monotonic()
+
     # 0. Proxy ön kontrolü
     proxy_aktif, proxy_durum_mesaji = proxy_saglik_kontrolu(config.PROXY_URL)
     aktif_proxy_url = config.PROXY_URL if proxy_aktif else ""
-    print(f"Proxy durumu [{config.PROXY_MODU}]: {proxy_durum_mesaji}")
+    log(f"Proxy durumu [{config.PROXY_MODU}]: {proxy_durum_mesaji}")
 
-    with oturum_olustur() as oturum:
+    with oturum_olustur(tekrar_sayisi=1) as oturum:
         id_havuzu: dict[str, list[AkisAdayi]] = {}
         ad_havuzu: dict[str, list[AkisAdayi]] = {}
         ozel_kanallar: list[tuple[str, AkisAdayi]] = []
@@ -288,6 +335,7 @@ def ana() -> int:
             havuza_ekle(onceki_kayitlar)
 
         # 1c. iptv-org kaynakları (tr, be, nl)
+        log("Kaynak listeler indiriliyor...")
         for url in config.IPTV_ORG_KAYNAKLAR:
             dosya_adi = url.rsplit("/", 1)[-1]
             icerik = metin_indir(oturum, url)
@@ -300,21 +348,32 @@ def ana() -> int:
             if icerik:
                 havuza_ekle(m3u_ayristir(icerik, "ek-kaynak"), sadece_guvenilen=True)
 
-        # 2. Kanal listesi ve sıralama
+        # 2. Kanal listesi, özel group-title önceliği ve sıralama
+        ozel_grup_haritasi: dict[str, str] = {}
+        for kok_kucuk, aday in ozel_kanallar:
+            gt = group_title_ayikla(aday.baslik)
+            if gt:
+                ozel_grup_haritasi[kok_kucuk] = gt
+
         tanimli_kucuk = {kok.lower() for kok, _ in config.KANAL_TANIMLARI}
-        is_listesi: list[tuple[str, str]] = list(config.KANAL_TANIMLARI)
+        is_listesi: list[tuple[str, str]] = [
+            (kok, ozel_grup_haritasi.get(kok.lower(), kategori))
+            for kok, kategori in config.KANAL_TANIMLARI
+        ]
         eklenen_ozeller: set[str] = set()
         for kok_kucuk, aday in ozel_kanallar:
             if kok_kucuk not in tanimli_kucuk and kok_kucuk not in eklenen_ozeller:
                 _, orijinal_kok = tvg_id_ayikla(aday.baslik)
-                kategori = config.OZEL_KATEGORILER.get(kok_kucuk, "Diğer")
+                gt = group_title_ayikla(aday.baslik)
+                kategori = gt or config.OZEL_KATEGORILER.get(kok_kucuk, "Diğer")
                 is_listesi.append((orijinal_kok or kok_kucuk, kategori))
                 eklenen_ozeller.add(kok_kucuk)
 
         # 3. Logolar ve EPG XMLTV kaynakları
+        log("Logolar yükleniyor...")
         logolar = logolari_yukle(oturum)
         aktif_epg_urller, epg_haritasi = epg_kaynaklarini_yukle(oturum)
-        print(f"EPG durumu: {len(aktif_epg_urller)} kaynak aktif, {len(epg_haritasi)} eşleştirme anahtarı yüklendi.")
+        log(f"EPG durumu: {len(aktif_epg_urller)} kaynak aktif, {len(epg_haritasi)} eşleştirme anahtarı yüklendi.")
 
     # 4. Aday eşleştirme
     def kanal_adaylarini_bul(kok: str) -> list[AkisAdayi]:
@@ -329,15 +388,18 @@ def ana() -> int:
                 adaylar.extend(ad_havuzu.get(ad, []))
         return adaylar
 
-    # 5. Tüm kanalları TEK SEFERDE paralel olarak doğrula (gerekirse EU/TR proxy ile)
+    # 5. Tüm kanalları TEK SEFERDE paralel olarak doğrula
+    log(f"{len(is_listesi)} kanal paralel olarak doğrulanıyor...")
+
     def kanali_isle(eleman: tuple[str, str]) -> dict:
         kok, kategori = eleman
         adaylar = kanal_adaylarini_bul(kok)
         if not adaylar:
+            log(f"  [EKSİK] {kok}")
             return {"kok": kok, "kategori": kategori, "durum": "EKSIK", "secilen": None, "adaylar": []}
 
-        with oturum_olustur() as dogrudan_oturum:
-            proxy_oturumu = oturum_olustur(aktif_proxy_url) if aktif_proxy_url else None
+        with oturum_olustur(tekrar_sayisi=0) as dogrudan_oturum:
+            proxy_oturumu = oturum_olustur(aktif_proxy_url, tekrar_sayisi=0) if aktif_proxy_url else None
             try:
                 en_iyi, tum_sonuclar = en_iyi_adayi_sec(
                     dogrudan_oturum,
@@ -352,18 +414,23 @@ def ana() -> int:
         if en_iyi is None:
             geo_ozel = next((s for s in tum_sonuclar if s.aday.ozel_mi and s.durum == "GEO_BLOCK"), None)
             if geo_ozel is not None:
+                log(f"  [GEO]   {kok}")
                 return {"kok": kok, "kategori": kategori, "durum": "GEO_KORUNDU", "secilen": geo_ozel, "adaylar": adaylar}
 
             herhangi_ozel = next((s for s in tum_sonuclar if s.aday.ozel_mi), None)
             if herhangi_ozel is not None:
+                log(f"  [ÖZEL]  {kok} ({herhangi_ozel.sebep})")
                 return {"kok": kok, "kategori": kategori, "durum": "OZEL_UYARI", "secilen": herhangi_ozel, "adaylar": adaylar}
 
             geo_genel = next((s for s in tum_sonuclar if s.durum == "GEO_BLOCK"), None)
             if geo_genel is not None:
+                log(f"  [GEO]   {kok}")
                 return {"kok": kok, "kategori": kategori, "durum": "GEO_KORUNDU", "secilen": geo_genel, "adaylar": adaylar}
 
+            log(f"  [HATA]  {kok}")
             return {"kok": kok, "kategori": kategori, "durum": "CALISMIYOR", "secilen": None, "adaylar": adaylar}
 
+        log(f"  [OK]    {kok} -> puan={en_iyi.puan}, {en_iyi.cozunurluk}, {en_iyi.gecikme_ms}ms")
         return {
             "kok": kok,
             "kategori": kategori,
@@ -372,7 +439,7 @@ def ana() -> int:
             "adaylar": adaylar,
         }
 
-    with ThreadPoolExecutor(max_workers=config.MAKS_ISCI) as havuz:
+    with ThreadPoolExecutor(max_workers=max(config.MAKS_ISCI, 16)) as havuz:
         sonuclar = list(havuz.map(kanali_isle, is_listesi))
 
     # 6. #EXTM3U başlığı (EPG URL'leri dahil) ve rapor
@@ -389,6 +456,7 @@ def ana() -> int:
         "",
         f"- **Proxy ({config.PROXY_MODU}):** {proxy_durum_mesaji}",
         f"- **EPG Kaynakları:** {len(aktif_epg_urller)}/{len(config.EPG_KAYNAKLARI)} aktif",
+        f"- **Toplam Süre:** {time.monotonic() - baslangic:.1f} saniye",
         "",
         "| Kanal | Kategori | Durum | EPG | Puan | Çözünürlük | Gecikme | Kaynak / Sunucu |",
         "|---|---|---|---|---:|---|---:|---|",
@@ -416,7 +484,6 @@ def ana() -> int:
         kanal_adi = kanal_adi_temizle(ozel_meta.baslik) or kanal_adi_temizle(aday.baslik) or kok
         logo = logo_ayikla(ozel_meta.baslik) or logo_ayikla(aday.baslik) or logolar.get(kok.lower(), "")
 
-        # EPG XMLTV channel id eşleştirmesi (KarizmoTV.ev gibi özel ev kanalları korunur)
         if tam_id.endswith(".ev"):
             nihai_tvg_id, epg_eslesti = tam_id, False
         else:
@@ -458,9 +525,9 @@ def ana() -> int:
     gecici_yol.replace(cikti_yol)
 
     ozet = "\n".join(rapor_satirlari) + "\n"
-    print(
-        f"Tamamlandı: {yazilan_sayisi}/{len(is_listesi)} kanal yazıldı "
-        f"({epg_eslesen_sayisi} kanal EPG ile eşleşti)."
+    log(
+        f"Tamamlandı ({time.monotonic() - baslangic:.1f} sn): "
+        f"{yazilan_sayisi}/{len(is_listesi)} kanal yazıldı ({epg_eslesen_sayisi} EPG eşleşti)."
     )
 
     github_ozet = os.environ.get("GITHUB_STEP_SUMMARY")
