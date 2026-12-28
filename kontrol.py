@@ -60,7 +60,7 @@ def proxy_maskele(proxy_url: str) -> str:
     return f"{parca.scheme}://***@{host}{port}" if parca.username else f"{parca.scheme}://{host}{port}"
 
 
-def oturum_olustur(proxy_url: str = "") -> requests.Session:
+def oturum_olustur(proxy_url: str = "", tekrar_sayisi=1):) -> requests.Session:
     """Yeniden deneme (retry), bağlantı havuzu ve opsiyonel proxy ile HTTP oturumu oluşturur."""
     oturum = requests.Session()
     retry = Retry(
