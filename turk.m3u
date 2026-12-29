@@ -57,9 +57,9 @@ http://176.65.153.40:6002/play/a013/index.m3u8
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRT.WORLD.tr" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="Haber",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="DİYANET.TV.tr" tvg-name="Diyanet TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="Ulusal",Diyanet TV
+#EXTINF:-1 tvg-id="DİYANET.TV.tr" tvg-name="Diyanet TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Diyanet_TV_logo.svg/960px-Diyanet_TV_logo.svg.png" group-title="Yaşam",Diyanet TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ÇİFTÇİ.TV.tr" tvg-name="Çiftçi TV" tvg-logo="https://i.imgur.com/CLzP4vL.png" group-title="Belgesel",Çiftçi TV
+#EXTINF:-1 tvg-id="ÇİFTÇİ.TV.tr" tvg-name="Çiftçi TV" tvg-logo="https://i.imgur.com/CLzP4vL.png" group-title="Yaşam",Çiftçi TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 tvg-id="TİVİBU.SPOR.tr" tvg-name="Tivibu Spor" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="Spor",Tivibu Spor
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
@@ -86,15 +86,13 @@ https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 #EXTINF:-1 tvg-id="ESTV.tr" tvg-name="ES TV" tvg-logo="https://i.imgur.com/epAEBrp.png" group-title="Ulusal",ES TV
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 #EXTINF:-1 tvg-id="Yesilcam.tr" tvg-name="Yesilcam" tvg-logo="https://www.kinoundco.de/image/posters/aZc6TRH9jQe0swUcVAk1lx8OAEe.jpg" group-title="Sinema",Yesilcam
-https://bstelevision.com/proxy_stream.php?u=http://162.212.179.33:80/gin-trn09/gt-yesilcam-tv1/tracks-v1a1/rewind-8800.m3u8
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=54233&token=d8d23efe15cca8da5d439de7e9485495&server=v2.catcast.tv
 #EXTINF:-1 tvg-id="Yesilcam2.tr" tvg-name="Yesilcam 2" tvg-logo="https://www.kinoundco.de/image/posters/aZc6TRH9jQe0swUcVAk1lx8OAEe.jpg" group-title="Sinema",Yesilcam 2
 https://autopilot.catcast.tv/mobile.m3u8?channel_id=50735&token=17c480ae991c3c2300232a59f7ec2916&server=v2.catcast.tv
 #EXTINF:-1 tvg-id="Yesilcam3.tr" tvg-name="Yesilcam 3" tvg-logo="https://www.kinoundco.de/image/posters/aZc6TRH9jQe0swUcVAk1lx8OAEe.jpg" group-title="Sinema",Yesilcam 3
 https://autopilot.catcast.tv/mobile.m3u8?channel_id=50471&token=90d719575992dc75ef1307d82b4e5b7c&server=v2.catcast.tv
 #EXTINF:-1 tvg-id="tabii.TV.tr" tvg-name="Tabii TV" tvg-logo="https://cms-tabii-assets.tabii.com/thumbnails/23963_781e9dee-cbd8-491a-b166-0b1df25b3bd0_720.jpeg" group-title="Sinema",Tabii TV
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
-#EXTINF:-1 tvg-id="SuperTurk.tr" tvg-name="Super Turk" tvg-logo="https://i.ebayimg.com/images/g/KTUAAOSwiz5k8cYF/s-l400.jpg" group-title="Sinema",Super Turk
-https://bstelevision.com/proxy_stream.php?video_id=0&type=m3u8&u=http%3A%2F%2F75.119.144.48%2FSUPERTURK_TV_STREAM%2Ftracks-v1a1%2Fmono.m3u8
 #EXTINF:-1 tvg-id="KemalSunal.tr" tvg-name="Kemal Sunal" tvg-logo="https://www.kinoundco.de/image/posters/aZc6TRH9jQe0swUcVAk1lx8OAEe.jpg" group-title="Sinema",Kemal Sunal
 https://autopilot.catcast.tv/mobile.m3u8?channel_id=50432&token=489f3fc29754f959c6bb7944253add0e&server=v2.catcast.tv
 #EXTINF:-1 tvg-id="CennetMahallesi.tr" tvg-name="Cennet Mahallesi" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/50/Cennet_Mahallesi.jpeg" group-title="Sinema",Cennet Mahallesi
