@@ -7,6 +7,8 @@ https://tv-trt1.medya.trt.com.tr/master.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-id="KANAL.D.tr" tvg-name="Kanal D" tvg-logo="https://i.imgur.com/9o1atM6.png" group-title="Ulusal",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-id="SHOW.TV.tr" tvg-name="Show TV" tvg-logo="https://i.imgur.com/1l7SCCu.png" group-title="Ulusal",Show TV
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-id="STAR.TV.tr" tvg-name="Star TV" tvg-logo="https://i.imgur.com/9O3DHRB.png" group-title="Ulusal",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 #EXTINF:-1 tvg-id="NOW.tr" tvg-name="NOW TV" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Ulusal",NOW TV
@@ -60,15 +62,7 @@ https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95
 #EXTINF:-1 tvg-id="ÇİFTÇİ.TV.tr" tvg-name="Çiftçi TV" tvg-logo="https://i.imgur.com/CLzP4vL.png" group-title="Yaşam",Çiftçi TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 tvg-id="TİVİBU.SPOR.tr" tvg-name="Tivibu Spor" tvg-logo="https://i.imgur.com/qvrKQY3.png" group-title="Spor",Tivibu Spor
-https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
-#EXTINF:-1 tvg-id="beIN.SPORTS.1.tr" tvg-name="beIN Sports 1 Turk" group-title="Spor",beIN Sports 1 Turk
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
-#EXTINF:-1 tvg-id="beIN.SPORTS.2.tr" tvg-name="beIN Sports 2 Turk" group-title="Spor",beIN Sports 2 Turk
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
-#EXTINF:-1 tvg-id="beIN.SPORTS.3.tr" tvg-name="beIN Sports 3 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="Spor",beIN Sports 3 Turk
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
-#EXTINF:-1 tvg-id="beIN.SPORTS.4.tr" tvg-name="beIN Sports 4 Turk" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="Spor",beIN Sports 4 Turk
-http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
+https://yayin2.canlitv.fun/live/tivibuspor.stream/playlist.m3u8?hash=7c0872b9f2258de974011cc55448c90c
 #EXTINF:-1 tvg-id="TLC.tr" tvg-name="TLC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Belgesel",TLC
 https://yayin2.canlitv.fun/live/tlc.stream/playlist.m3u8?hash=7c0872b9f2258de974011cc55448c90c
 #EXTINF:-1 tvg-id="DMAX.tr" tvg-name="DMAX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png" group-title="Belgesel",DMAX
@@ -85,29 +79,9 @@ https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8
 https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 #EXTINF:-1 tvg-id="Yesilcam.tr" tvg-name="Yesilcam" tvg-logo="https://www.kinoundco.de/image/posters/aZc6TRH9jQe0swUcVAk1lx8OAEe.jpg" group-title="Sinema",Yesilcam
 https://autopilot.catcast.tv/mobile.m3u8?channel_id=54233&token=d8d23efe15cca8da5d439de7e9485495&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="Yesilcam2.tr" tvg-name="Yesilcam 2" tvg-logo="https://www.kinoundco.de/image/posters/aZc6TRH9jQe0swUcVAk1lx8OAEe.jpg" group-title="Sinema",Yesilcam 2
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50735&token=17c480ae991c3c2300232a59f7ec2916&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="Yesilcam3.tr" tvg-name="Yesilcam 3" tvg-logo="https://www.kinoundco.de/image/posters/aZc6TRH9jQe0swUcVAk1lx8OAEe.jpg" group-title="Sinema",Yesilcam 3
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50471&token=90d719575992dc75ef1307d82b4e5b7c&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="tabii.TV.tr" tvg-name="Tabii TV" tvg-logo="https://cms-tabii-assets.tabii.com/thumbnails/23963_781e9dee-cbd8-491a-b166-0b1df25b3bd0_720.jpeg" group-title="Sinema",Tabii TV
-https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
 #EXTINF:-1 tvg-id="KemalSunal.tr" tvg-name="Kemal Sunal" tvg-logo="https://www.kinoundco.de/image/posters/aZc6TRH9jQe0swUcVAk1lx8OAEe.jpg" group-title="Sinema",Kemal Sunal
 https://autopilot.catcast.tv/mobile.m3u8?channel_id=50432&token=489f3fc29754f959c6bb7944253add0e&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="CennetMahallesi.tr" tvg-name="Cennet Mahallesi" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/50/Cennet_Mahallesi.jpeg" group-title="Sinema",Cennet Mahallesi
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50489&token=878846f1deb173867cd9793fd657d0a5&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="KurtlarVadisi.tr" tvg-name="Kurtlar Vadisi" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/1/1f/Kurtlar-vadisi-eski.jpg" group-title="Sinema",Kurtlar Vadisi
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50688&token=30286ab546ef4e2c6376b2fb8f4995ba&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="VanDamme.tr" tvg-name="Van Damme" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/27/Jean-Claude_Van_Damme_2012.jpg" group-title="Sinema",Van Damme
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50713&token=cfd09ce76e48577c82e917819ccbc685&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="JackieChan.tr" tvg-name="Jackie Chan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8b/Jackie_Chan_July_2016.jpg" group-title="Sinema",Jackie Chan
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50729&token=6f8b2f2ea8d2090ac3910c5842206d49&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="BruceLee.tr" tvg-name="Bruce Lee" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ca/Bruce_Lee_1973.jpg" group-title="Sinema",Bruce Lee
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50734&token=55a4b202f3aaf82497215d367321c494&server=v2.catcast.tv
+#EXTINF:-1 tvg-id="MrBean.uk" tvg-name="Mr. Bean" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Mrbeanlogo.png" group-title="Sinema",Mr. Bean
+https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TomAndJerry.tr" tvg-name="Tom and Jerry" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/Tom_And_Jerry_Logo_2014.png" group-title="Çocuk",Tom and Jerry
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=43075&token=3949f97e118714219227b94a63a1b0b0&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="LooneyTunes.tr" tvg-name="Looney Tunes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ac/Looney_Tunes_logo_1985-2024.png" group-title="Çocuk",Looney Tunes
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50634&token=7bc9093812d7a27e582df57e0f9058fb&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="MasaIleKocaAyi.tr" tvg-name="Maşa ile Koca Ayı" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/93/Masha_and_The_Bear_logo.png" group-title="Çocuk",Maşa ile Koca Ayı
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50560&token=b41956504a723a6b2ec1fd36b6f9a87f&server=v2.catcast.tv
-#EXTINF:-1 tvg-id="NesetErtas.tr" tvg-name="Neşet Ertaş" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/1/1c/Ne%C5%9Fet_Erta%C5%9F.jpg" group-title="Müzik",Neşet Ertaş
-https://autopilot.catcast.tv/mobile.m3u8?channel_id=50805&token=c5c81456adfd2b078c457222883d3016&server=v2.catcast.tv
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
